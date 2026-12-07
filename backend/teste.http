@@ -1,0 +1,72 @@
+### TESTES DA API DO SISTEMA WEB - REST Client
+
+### Teste se o servidor está funcionando
+GET http://localhost:3000/
+Content-Type: application/json
+
+### Cadastrar Usuário 1 (Ana)
+POST http://localhost:3000/leitor
+Content-Type: application/json
+
+{
+    "nome": "Ana",
+    "email": "ana@gmail.com",
+    "telefone": "48-98877-6655"
+}
+
+### Cadastrar Usuário 2 (Bruno)
+POST http://localhost:3000/leitor
+Content-Type: application/json
+
+{
+    "nome": "Bruno",
+    "email": "bruno@gmail.com",
+    "telefone": "47-95544-3322"
+}
+
+### Cadastrar Usuário 3 (Diego)
+POST http://localhost:3000/leitor
+Content-Type: application/json
+
+{
+    "nome": "Diego",
+    "email": "diego@gmail.com",
+    "telefone": "47-94488-7755"
+}
+
+
+### Cadastrar Livro 1 (Arquitetura Limpa)
+POST http://localhost:3000/livro
+Content-Type: application/json
+
+{
+    "titulo": "Arquitetura Limpa",
+    "genero": "TECNICO",
+    "preco": 45.00,
+    "qtdeExemplares": 8,
+    "dataAquisicao": "2026-10-08"
+}
+
+### Cadastrar Livro 2 (Duna: o retorno)
+POST http://localhost:3000/livro
+Content-Type: application/json
+
+{
+    "titulo": "Duna: o retorno",
+    "genero": "FICCAO",
+    "preco": 55.00,
+    "qtdeExemplares": 7,
+    "dataAquisicao": "2026-10-09"
+}
+
+### Cadastrar Livro 3 (O Senhor dos Anéis)
+POST http://localhost:3000/livro
+Content-Type: application/json
+
+{
+    "titulo": "O Senhor dos Anéis",
+    "genero": "FICCAO",
+    "preco": 97.00,
+    "qtdeExemplares": 12,
+    "dataAquisicao": "2026-10-11"
+}
